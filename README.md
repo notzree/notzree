@@ -20,7 +20,7 @@ as an Inference Engineer.
 
 ### Outside of work
 
-running, lifting, camping, and DJing. 🎧
+running, lifting, camping
 
 ---
 
